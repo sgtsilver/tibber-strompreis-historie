@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="366" viewBox="0 0 560 366" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Preisverlauf März 2026</title>
+<desc id="d">Täglicher Medianpreis im März 2026: niedrigster 0,209, Median 0,354, höchster 0,736 Euro pro kWh.</desc>
+<rect width="560" height="366" rx="10" fill="#ffffff" stroke="#e1e3e6"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="650">März 2026</text>
+<text x="540.0" y="30.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">4 Tage fehlen</text>
+<text x="20.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Niedrigster</text>
+<text x="20.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,209</text>
+<text x="200.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Median</text>
+<text x="200.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,354</text>
+<text x="380.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Höchster</text>
+<text x="380.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,736</text>
+<line x1="46" x2="544" y1="207.6" y2="207.6" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="211.1" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,20</text>
+<line x1="46" x2="544" y1="168.2" y2="168.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="171.7" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,40</text>
+<line x1="46" x2="544" y1="128.9" y2="128.9" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="132.4" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,60</text>
+<text x="46.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">1</text>
+<text x="195.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">10</text>
+<text x="361.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">20</text>
+<text x="544.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">31</text>
+<clipPath id="c202603"><rect x="45" y="96" width="500" height="116"/></clipPath>
+<g clip-path="url(#c202603)">
+<polygon points="46.0,176.3 62.6,134.2 79.2,145.1 95.8,102.2 112.4,145.5 129.0,144.5 145.6,156.7 162.2,160.0 178.8,141.9 195.4,147.2 212.0,163.1 212.0,202.6 195.4,184.8 178.8,187.7 162.2,202.6 145.6,202.6 129.0,192.0 112.4,202.6 95.8,196.7 79.2,197.5 62.6,199.3 46.0,202.8" fill="#257de0" opacity="0.16"/>
+<polyline points="46.0,188.9 62.6,182.3 79.2,179.0 95.8,171.7 112.4,175.0 129.0,174.4 145.6,172.8 162.2,173.6 178.8,172.3 195.4,171.2 212.0,186.1" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="295.0,160.0 311.6,152.3 328.2,167.5 344.8,146.4 361.4,147.0 378.0,158.2 394.6,159.2 411.2,130.1 427.8,167.9 444.4,161.8 461.0,160.0 477.6,155.1 494.2,164.9 510.8,173.2 527.4,172.4 544.0,155.1 544.0,193.2 527.4,202.6 510.8,203.2 494.2,201.5 477.6,189.5 461.0,202.6 444.4,202.6 427.8,202.6 411.2,194.2 394.6,205.8 378.0,197.9 361.4,189.5 344.8,174.1 328.2,203.4 311.6,181.8 295.0,181.8" fill="#257de0" opacity="0.16"/>
+<polyline points="295.0,173.2 311.6,176.0 328.2,182.4 344.8,166.0 361.4,169.1 378.0,172.5 394.6,180.3 411.2,170.3 427.8,179.5 444.4,202.3 461.0,179.6 477.6,174.9 494.2,182.1 510.8,184.6 527.4,187.1 544.0,177.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="20.0" y="256.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Monatsdurchschnitt</text>
+<text x="540.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,347</text>
+<text x="20.0" y="274.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">davon Netz, Abgaben, Steuern</text>
+<text x="540.0" y="274.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,226 · 65 %</text>
+<text x="20.0" y="292.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Günstigster Tag</text>
+<text x="540.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">25. Mär · 0,227</text>
+<text x="20.0" y="310.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Teuerster Tag</text>
+<text x="540.0" y="310.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">19. Mär · 0,411</text>
+<text x="20.0" y="328.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Letzte vs. erste Woche</text>
+<text x="540.0" y="328.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">▼ 9 %</text>
+</svg>

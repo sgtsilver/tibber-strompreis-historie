@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="366" viewBox="0 0 560 366" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Preisverlauf Dezember 2026</title>
+<desc id="d">Täglicher Medianpreis im Dezember 2026: niedrigster 0,426, Median 0,503, höchster 1,408 Euro pro kWh.</desc>
+<rect width="560" height="366" rx="10" fill="#ffffff" stroke="#e1e3e6"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="650">Dezember 2026</text>
+<text x="540.0" y="30.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">bis 3. Dez</text>
+<text x="20.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Niedrigster</text>
+<text x="20.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,426</text>
+<text x="200.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Median</text>
+<text x="200.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,503</text>
+<text x="380.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Höchster</text>
+<text x="380.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">1,408</text>
+<line x1="46" x2="544" y1="198.0" y2="198.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="201.5" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,50</text>
+<line x1="46" x2="544" y1="145.2" y2="145.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="148.7" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">1,00</text>
+<text x="46.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">1</text>
+<text x="195.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">10</text>
+<text x="361.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">20</text>
+<text x="544.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">31</text>
+<clipPath id="c202612"><rect x="45" y="96" width="500" height="116"/></clipPath>
+<g clip-path="url(#c202612)">
+<polygon points="46.0,192.7 62.6,186.3 79.2,102.2 79.2,198.8 62.6,205.8 46.0,205.6" fill="#257de0" opacity="0.16"/>
+<polyline points="46.0,200.3 62.6,197.9 79.2,148.7" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="20.0" y="256.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Monatsdurchschnitt</text>
+<text x="540.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,604</text>
+<text x="20.0" y="274.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">davon Netz, Abgaben, Steuern</text>
+<text x="540.0" y="274.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,267 · 44 %</text>
+<text x="20.0" y="292.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Günstigster Tag</text>
+<text x="540.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1. Dez · 0,478</text>
+<text x="20.0" y="310.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Teuerster Tag</text>
+<text x="540.0" y="310.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">3. Dez · 0,968</text>
+<text x="20.0" y="328.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Letzte vs. erste Woche</text>
+<text x="540.0" y="328.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">zu wenige Tage</text>
+</svg>

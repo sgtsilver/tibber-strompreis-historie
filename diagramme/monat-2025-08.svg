@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="366" viewBox="0 0 560 366" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Preisverlauf August 2025</title>
+<desc id="d">Täglicher Medianpreis im August 2025: niedrigster 0,177, Median 0,355, höchster 0,588 Euro pro kWh.</desc>
+<rect width="560" height="366" rx="10" fill="#ffffff" stroke="#e1e3e6"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="650">August 2025</text>
+<text x="540.0" y="30.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">vollständig</text>
+<text x="20.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Niedrigster</text>
+<text x="20.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,177</text>
+<text x="200.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Median</text>
+<text x="200.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,355</text>
+<text x="380.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Höchster</text>
+<text x="380.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,588</text>
+<line x1="46" x2="544" y1="200.0" y2="200.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="203.5" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,20</text>
+<line x1="46" x2="544" y1="149.6" y2="149.6" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="153.1" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,40</text>
+<line x1="46" x2="544" y1="99.2" y2="99.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="102.7" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,60</text>
+<text x="46.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">1</text>
+<text x="195.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">10</text>
+<text x="361.4" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">20</text>
+<text x="544.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">31</text>
+<clipPath id="c202508"><rect x="45" y="96" width="500" height="116"/></clipPath>
+<g clip-path="url(#c202508)">
+<polygon points="46.0,151.6 62.6,154.6 79.2,158.2 95.8,156.6 112.4,155.1 129.0,136.2 145.6,144.8 162.2,142.0 178.8,149.1 195.4,150.6 212.0,129.9 228.6,140.5 245.2,119.4 261.8,102.2 278.4,150.1 295.0,156.6 311.6,154.1 328.2,128.2 344.8,148.8 361.4,146.8 378.0,152.4 394.6,153.4 411.2,150.3 427.8,152.1 444.4,117.6 461.0,128.4 477.6,120.9 494.2,124.4 510.8,143.0 527.4,148.3 544.0,146.8 544.0,187.6 527.4,187.6 510.8,171.3 494.2,161.2 477.6,172.3 461.0,179.6 444.4,185.6 427.8,189.7 411.2,187.4 394.6,187.4 378.0,170.5 361.4,176.8 344.8,184.6 328.2,183.1 311.6,187.9 295.0,187.4 278.4,187.4 261.8,175.0 245.2,179.1 228.6,186.4 212.0,187.4 195.4,205.8 178.8,191.9 162.2,187.4 145.6,187.9 129.0,190.9 112.4,190.9 95.8,187.4 79.2,190.4 62.6,187.4 46.0,172.8" fill="#257de0" opacity="0.16"/>
+<polyline points="46.0,157.9 62.6,160.3 79.2,171.4 95.8,165.8 112.4,181.7 129.0,169.1 145.6,159.8 162.2,160.5 178.8,159.1 195.4,163.6 212.0,159.7 228.6,159.5 245.2,159.4 261.8,159.1 278.4,158.9 295.0,161.9 311.6,161.7 328.2,160.6 344.8,159.4 361.4,158.8 378.0,159.2 394.6,161.8 411.2,161.7 427.8,160.3 444.4,160.5 461.0,157.7 477.6,158.3 494.2,156.1 510.8,161.8 527.4,161.9 544.0,168.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="20.0" y="256.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Monatsdurchschnitt</text>
+<text x="540.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,342</text>
+<text x="20.0" y="274.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">davon Netz, Abgaben, Steuern</text>
+<text x="540.0" y="274.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,247 · 72 %</text>
+<text x="20.0" y="292.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Günstigster Tag</text>
+<text x="540.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">5. Aug · 0,273</text>
+<text x="20.0" y="310.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Teuerster Tag</text>
+<text x="540.0" y="310.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">28. Aug · 0,374</text>
+<text x="20.0" y="328.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Letzte vs. erste Woche</text>
+<text x="540.0" y="328.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">▲ 7 %</text>
+</svg>

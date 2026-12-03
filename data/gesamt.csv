@@ -1,0 +1,2 @@
+erster_zeitpunkt,letzter_zeitpunkt,stunden_vorhanden,stunden_moeglich,niedrigster,niedrigster_zeitpunkt,hoechster,hoechster_zeitpunkt,median,mittelwert,stunden_negativ
+2024-03-23T23:00+01:00,2026-12-03T17:00+01:00,22554,23635,-0.37,2026-05-01T13:00+02:00,2.996,2024-06-26T06:00+02:00,0.3532,0.3542,12

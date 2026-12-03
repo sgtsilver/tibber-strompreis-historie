@@ -1,0 +1,4 @@
+jahr,netzentgelt_arbeitspreis_ct_kwh,konzessionsabgabe_ct_kwh,stromsteuer_ct_kwh,kwkg_umlage_ct_kwh,offshore_netzumlage_ct_kwh,aufschlag_besondere_netznutzung_ct_kwh,summe_netto_ct_kwh,mehrwertsteuer_prozent,netzentgelt_grundpreis_eur_jahr
+2024,11.34,2.39,2.05,0.275,0.656,0.643,17.354,19,60.0
+2025,12.11,2.39,2.05,0.277,0.816,1.558,19.201,19,72.0
+2026,9.7,2.39,2.05,0.446,0.941,1.559,17.086,19,72.0

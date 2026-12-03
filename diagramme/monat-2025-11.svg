@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="366" viewBox="0 0 560 366" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Preisverlauf November 2025</title>
+<desc id="d">Täglicher Medianpreis im November 2025: niedrigster 0,255, Median 0,361, höchster 0,726 Euro pro kWh.</desc>
+<rect width="560" height="366" rx="10" fill="#ffffff" stroke="#e1e3e6"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="650">November 2025</text>
+<text x="540.0" y="30.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">vollständig</text>
+<text x="20.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Niedrigster</text>
+<text x="20.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,255</text>
+<text x="200.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Median</text>
+<text x="200.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,361</text>
+<text x="380.0" y="56.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">Höchster</text>
+<text x="380.0" y="76.0" font-size="16" fill="#191919" text-anchor="start" font-weight="650">0,726</text>
+<line x1="46" x2="544" y1="173.9" y2="173.9" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="177.4" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,40</text>
+<line x1="46" x2="544" y1="129.9" y2="129.9" stroke="#e7e7e7" stroke-width="1"/>
+<text x="40.0" y="133.4" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">0,60</text>
+<text x="46.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="start" font-weight="400">1</text>
+<text x="200.6" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">10</text>
+<text x="372.3" y="227.0" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">20</text>
+<text x="544.0" y="227.0" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">30</text>
+<clipPath id="c202511"><rect x="45" y="96" width="500" height="116"/></clipPath>
+<g clip-path="url(#c202511)">
+<polygon points="46.0,182.9 63.2,170.2 80.3,170.4 97.5,161.8 114.7,163.1 131.9,161.6 149.0,149.5 166.2,169.5 183.4,172.1 200.6,160.7 217.7,166.6 234.9,171.7 252.1,169.5 269.2,166.6 286.4,173.9 303.6,171.5 320.8,172.8 337.9,163.8 355.1,165.8 372.3,155.0 389.4,124.9 406.6,174.8 423.8,182.0 441.0,128.6 458.1,102.2 475.3,109.7 492.5,172.4 509.7,176.1 526.8,177.0 544.0,178.5 544.0,191.1 526.8,188.4 509.7,194.6 492.5,193.5 475.3,185.3 458.1,183.8 441.0,188.9 423.8,191.5 406.6,188.2 389.4,184.5 372.3,184.5 355.1,185.6 337.9,188.0 320.8,188.4 303.6,187.3 286.4,192.4 269.2,191.7 252.1,205.3 234.9,197.0 217.7,191.7 200.6,187.1 183.4,185.1 166.2,185.1 149.0,186.0 131.9,187.1 114.7,193.5 97.5,205.8 80.3,204.5 63.2,191.9 46.0,204.5" fill="#257de0" opacity="0.16"/>
+<polyline points="46.0,197.8 63.2,186.5 80.3,187.1 97.5,185.8 114.7,183.8 131.9,181.9 149.0,180.6 166.2,180.3 183.4,181.6 200.6,178.8 217.7,182.9 234.9,186.9 252.1,190.3 269.2,179.2 286.4,184.5 303.6,181.0 320.8,183.4 337.9,182.4 355.1,181.0 372.3,173.5 389.4,171.1 406.6,183.6 423.8,188.6 441.0,175.5 458.1,138.5 475.3,163.3 492.5,183.8 509.7,183.1 526.8,183.6 544.0,185.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="20.0" y="256.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Monatsdurchschnitt</text>
+<text x="540.0" y="256.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,371</text>
+<text x="20.0" y="274.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">davon Netz, Abgaben, Steuern</text>
+<text x="540.0" y="274.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">0,251 · 68 %</text>
+<text x="20.0" y="292.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Günstigster Tag</text>
+<text x="540.0" y="292.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">1. Nov · 0,291</text>
+<text x="20.0" y="310.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Teuerster Tag</text>
+<text x="540.0" y="310.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">25. Nov · 0,561</text>
+<text x="20.0" y="328.0" font-size="12" fill="#5f6368" text-anchor="start" font-weight="400">Letzte vs. erste Woche</text>
+<text x="540.0" y="328.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">▲ 17 %</text>
+</svg>
